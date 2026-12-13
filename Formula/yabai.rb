@@ -1,9 +1,9 @@
 class Yabai < Formula
   desc "Tiling window manager for macOS (macOS 27 / Golden Gate fork)"
   homepage "https://github.com/aryanmendpara/yabai"
-  url "https://github.com/aryanmendpara/yabai/archive/refs/tags/v7.1.28-macos27.5.tar.gz"
-  version "7.1.28-macos27.5"
-  sha256 "17c99f03ddaf44122d84a89dc9bb19472a7c320473c4af467a9bea6110a9e5dd"
+  url "https://github.com/aryanmendpara/yabai/archive/refs/tags/v7.1.28-macos27.6.tar.gz"
+  version "7.1.28-macos27.6"
+  sha256 "8e130bb66700caeca4883cb34f4ccdb6ee4b06a8240fbdf0771a93b4110ee05d"
   license "MIT"
   head "https://github.com/aryanmendpara/yabai.git", branch: "master"
 
