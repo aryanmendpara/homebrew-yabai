@@ -3,7 +3,7 @@ class Yabai < Formula
   homepage "https://github.com/aryanmendpara/yabai"
   url "https://github.com/aryanmendpara/yabai/archive/refs/tags/v7.1.29-macos27.tar.gz"
   version "7.1.29-macos27"
-  sha256 "b969c42d7bc576a0a71a270da9ca4c0bf68305b54874b534def40666e2dd4a29"
+  sha256 "7e1d2758d13cfe584873d2c244f3df0e37a57f97cccf314b7d1a551de450ceaf"
   license "MIT"
   head "https://github.com/aryanmendpara/yabai.git", branch: "master"
 
